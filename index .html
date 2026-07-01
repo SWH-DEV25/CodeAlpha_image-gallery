@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Explorer Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Travel Explorer Gallery</h1>
+        <p>Discover Beautiful Places Around The World</p>
+    </header>
+
+    <!-- Filter Buttons -->
+
+    <div class="buttons">
+
+        <button class="active" onclick="filterSelection('all')">All</button>
+
+        <button onclick="filterSelection('nature')">Nature</button>
+
+        <button onclick="filterSelection('city')">City</button>
+
+        <button onclick="filterSelection('beach')">Beach</button>
+
+        <button onclick="filterSelection('mountain')">Mountain</button>
+
+    </div>
+
+
+<!-- Gallery -->
+
+<div class="gallery">
+
+    <!-- Nature -->
+
+    <div class="image nature">
+        <img src="images/nature1.avif" alt="Nature">
+    </div>
+
+    <div class="image nature">
+        <img src="images/nature2.avif" alt="Nature">
+    </div>
+
+    <div class="image nature">
+        <img src="images/nature3.avif" alt="Nature">
+    </div>
+
+    <div class="image nature">
+        <img src="images/nature4.avif" alt="Nature">
+    </div>
+
+    <div class="image nature">
+        <img src="images/nature5.avif" alt="Nature">
+    </div>
+
+    <!-- City -->
+
+    <div class="image city">
+        <img src="images/city1.avif" alt="City">
+    </div>
+
+    <div class="image city">
+        <img src="images/city2.avif" alt="City">
+    </div>
+
+    <div class="image city">
+        <img src="images/city3.avif" alt="City">
+    </div>
+
+    <div class="image city">
+        <img src="images/city4.avif" alt="City">
+    </div>
+
+    <div class="image city">
+        <img src="images/city5.avif" alt="City">
+    </div>
+
+    <!-- Beach -->
+
+    <div class="image beach">
+        <img src="images/beach1.avif" alt="Beach">
+    </div>
+
+    <div class="image beach">
+        <img src="images/beach2.avif" alt="Beach">
+    </div>
+
+    <div class="image beach">
+        <img src="images/beach3.avif" alt="Beach">
+    </div>
+
+    <div class="image beach">
+        <img src="images/beach4.avif" alt="Beach">
+    </div>
+
+    <div class="image beach">
+        <img src="images/beach5.avif" alt="Beach">
+    </div>
+
+    <!-- Mountain -->
+
+    <div class="image mountain">
+        <img src="images/mountain1.avif" alt="Mountain">
+    </div>
+
+    <div class="image mountain">
+        <img src="images/mountain2.avif" alt="Mountain">
+    </div>
+
+    <div class="image mountain">
+        <img src="images/mountain3.avif" alt="Mountain">
+    </div>
+
+    <div class="image mountain">
+        <img src="images/mountain4.avif" alt="Mountain">
+    </div>
+
+    <div class="image mountain">
+        <img src="images/mountain5.avif" alt="Mountain">
+    </div>
+
+</div>
+
+    <!-- Lightbox -->
+
+    <div class="lightbox">
+
+        <span class="close">&times;</span>
+
+        <span class="prev">&#10094;</span>
+
+        <img class="lightbox-img">
+
+        <span class="next">&#10095;</span>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
