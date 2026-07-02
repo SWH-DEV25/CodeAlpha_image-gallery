@@ -10,8 +10,6 @@ body{
     color:#fff;
 }
 
-/* Header */
-
 header{
     background:linear-gradient(135deg,#111827,#1f2937);
     text-align:center;
@@ -28,8 +26,6 @@ header p{
     font-size:18px;
     color:#cbd5e1;
 }
-
-/* Buttons */
 
 .buttons{
     display:flex;
@@ -56,8 +52,6 @@ header p{
     color:#111827;
 }
 
-/* Gallery */
-
 .gallery{
     width:95%;
     max-width:1600px;
@@ -67,8 +61,6 @@ header p{
     grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
     gap:30px;
 }
-
-/* Cards */
 
 .image{
     background:#1e293b;
@@ -95,8 +87,6 @@ header p{
 .image:hover img{
     transform:scale(1.1);
 }
-
-/* Lightbox */
 
 .lightbox{
     display:none;
@@ -154,46 +144,33 @@ header p{
     color:#f59e0b;
 }
 
-/* Responsive */
-
 @media(max-width:1200px){
-
 .gallery{
     grid-template-columns:repeat(2,1fr);
 }
-
 }
 
 @media(max-width:768px){
-
 header h1{
     font-size:32px;
 }
-
 header p{
     font-size:16px;
 }
-
 .gallery{
     grid-template-columns:1fr;
     width:92%;
 }
-
 .image img{
     height:260px;
 }
-
 .buttons button{
     width:140px;
 }
-
 .lightbox-img{
     width:95%;
 }
-
-.prev,
-.next{
+.prev,.next{
     font-size:40px;
 }
-
 }
